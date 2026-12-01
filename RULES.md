@@ -1,6 +1,6 @@
 # Submission rules
 
-**Status: proposed.** The curator confirms or changes these before the repository accepts submissions, then updates this line.
+**Status: confirmed** by the curator (@ubeffiong) on 2026-12-01. A change to these rules is a new commit that updates this line.
 
 ## 1. What may be submitted
 

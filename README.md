@@ -31,7 +31,7 @@ Read what it says would become public, then run it again without `--dry-run`. It
    - **Zenodo:** upload the zip to a new record on zenodo.org with the same license, publish it, and send its DOI (the DOI of that version) to the curator.
    - **E-mail:** send the zip to the submissions address.
 
-   Submissions address: **not announced yet**
+   Submissions address: **ubokobongokon@gmail.com**
 
 3. The curator checks it, and if accepted opens the pull request. Your name as you give it is public; your e-mail address is not added.
 
