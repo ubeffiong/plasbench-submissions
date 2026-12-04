@@ -1,0 +1,39 @@
+name: OPBI consent
+description: Say whether OPBI may show or use a submission of yours. Open it from the GitHub account that submitted it.
+title: "Consent: <submission_id>"
+labels: ["consent"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Publishing a submission is **not** this consent. This issue is public and is the record of your answer. It counts only if you opened the pull request
+        that added the submission. **Edit** it to change your answer; **close** it to withdraw. Use one issue per submission.
+        It does not change the licence you published under: others may still reuse your files as that licence allows.
+  - type: input
+    id: submission_id
+    attributes:
+      label: Submission ID
+    validations:
+      required: true
+  - type: dropdown
+    id: display
+    attributes:
+      label: Display on OPBI dashboards and leaderboards
+      options: ["no", "yes"]
+    validations:
+      required: true
+  - type: dropdown
+    id: publication
+    attributes:
+      label: Contact me about use in a paper
+      description: Authorship and wording are agreed with you before any use.
+      options: ["no", "yes"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I submitted this, I have the right to answer for it, and I understand this answer is public.
+          required: true

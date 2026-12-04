@@ -5,7 +5,5 @@ One new folder under `submissions/<panel_id>/<release>/<submission_id>/`, nothin
 - [ ] I read what becomes public and understand that git history is permanent.
 - [ ] I understand the licence lets others reuse what I publish (CC0 without credit, CC BY with credit).
 
-Optional, and separate from publishing. Leave unticked to be listed only; you can change your answer later by opening an issue.
-
-- [ ] **Display consent:** OPBI may show my results on its website dashboards and leaderboards.
-- [ ] **Publication contact:** OPBI may contact me about using my results in a paper. Authorship and wording are agreed before any use.
+Publishing is not consent for OPBI to chart, rank or write about your results. If you want that, after the merge open an
+**OPBI consent** issue (Issues, New issue) from this same account. Without it your submission is listed only.
