@@ -37,6 +37,14 @@ Read what it says would become public, then run it again without `--dry-run`. It
 
 Anything published on Zenodo is public before the curator sees it, and is hard to remove.
 
+## Reuse and consent
+
+The licence you choose lets others reuse what you publish: CC0 without even credit, CC BY with credit. If you need to control reuse, or plan your own
+paper first, do not submit yet.
+
+Publishing is **not** consent for the Open Plasmid Benchmarking Initiative to chart, rank or write about your results. That is a separate, optional tick
+in the pull request (or a sentence in your message to the curator). Without it your submission is listed only. To withdraw consent, open an issue.
+
 ## What happens next
 
 1. The `validate` check reads your files with a fixed PlasBench version. It never runs them.
