@@ -44,7 +44,8 @@ paper first, do not submit yet.
 
 Publishing is **not** consent for the Open Plasmid Benchmarking Initiative to chart, rank or write about your results. To agree, open an
 [OPBI consent](../../issues/new?template=consent.yml) issue **from the account that submitted**; edit it to change your answer and close it to withdraw.
-Without it your submission is listed only. If you submitted without GitHub, tell the curator in writing.
+The form asks two things separately: **display** (dashboards and leaderboards on the OPBI website) and **publication contact** (you may be contacted about
+use in a paper; nothing is used until authorship and wording are agreed). Without it your submission is listed only. If you submitted without GitHub, tell the curator in writing.
 
 ## What happens next
 
