@@ -1,6 +1,6 @@
 # Submission rules
 
-**Status: confirmed** by the curator (@ubeffiong) on 2026-12-01. A change to these rules is a new commit that updates this line.
+**Status: confirmed** by the curator (@ubeffiong) on 2026-12-01, amended 2026-12-04 (consent to display; sections 6 and 7). A change to these rules is a new commit that updates this line.
 
 ## 1. What may be submitted
 
@@ -44,10 +44,13 @@ checks the license, that nothing private is included, and that the tool and para
 closed: a pull request can edit the check itself, so a passing check alone is never enough.
 
 Merged means **accepted**: complete and traceable. It does not mean the results were reproduced, that the named tool produced them, or that they are
-correct. Accepted submissions are not ranked.
+correct. An accepted submission is listed, and is not charted or ranked. The one exception: if its submitter separately gives **display consent** (an OPBI
+consent issue, see the README), OPBI may show it on dashboards and, once every published gate is met, on a leaderboard. **Publication contact** is a
+separate choice and authorises contact only.
 
 ## 7. Withdrawal and correction
 
+- Consent is withdrawn on its own, without withdrawing the submission: edit or close the OPBI consent issue.
 - A merged folder is never edited. A correction is a new submission with a new ID.
 - To withdraw, open an issue. The curator adds the ID to `WITHDRAWN.tsv`; the submission leaves PlasBench's listing at the next update.
 - The curator may withdraw a submission that breaks these rules, or that was made against a panel release later retired.
